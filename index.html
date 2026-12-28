@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="VÉRTICE Streetwear: moda urbana. Marca fictícia, projeto demonstrativo.">
+<title>VÉRTICE Streetwear | Vista sua atitude</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="topo">
+  <a href="#inicio" class="marca"><img src="assets/logo.png" alt="VÉRTICE Streetwear" width="150" height="36"></a>
+  <button id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Principal">
+    <a href="#colecao">Coleção</a><a href="#categorias">Categorias</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a>
+  </nav>
+  <button id="carrinho-btn" type="button">Carrinho <span id="contador">0</span></button>
+</header>
+<main>
+<section class="hero" id="inicio">
+  <div><h1>SEU ESTILO.<br>SUAS REGRAS.</h1><p>Vista sua atitude.</p><a class="btn verde" href="#colecao">EXPLORAR COLEÇÃO</a></div>
+  <img src="https://images.pexels.com/photos/27097137/pexels-photo-27097137.jpeg?auto=compress&cs=tinysrgb&w=1200" onerror="this.onerror=null;this.src='assets/hero.jpg'" alt="Modelo com roupa streetwear na rua" fetchpriority="high">
+</section>
+<section class="bloco claro" id="colecao">
+  <h2>Coleção em destaque</h2>
+  <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoria"></div>
+  <div class="grade" id="produtos"></div>
+  <p id="vazio" hidden>Tênis chegam em breve.</p>
+</section>
+<section class="bloco" id="categorias">
+  <h2>Categorias</h2>
+  <div class="categorias">
+    <a href="#colecao" data-ir="Camisetas">Camisetas</a><a href="#colecao" data-ir="Moletons">Moletons</a><a href="#colecao" data-ir="Calças">Calças</a><a href="#colecao" data-ir="Tênis">Tênis</a><a href="#colecao" data-ir="Acessórios">Acessórios</a>
+  </div>
+</section>
+<section class="campanha" style="--foto:url('https://images.pexels.com/photos/18393526/pexels-photo-18393526.jpeg?auto=compress&cs=tinysrgb&w=1800'),url('assets/campanha.jpg')">
+  <h2>NÃO SIGA TENDÊNCIAS.<br>CRIE SEU CAMINHO.</h2>
+</section>
+<section class="bloco claro duas" id="sobre">
+  <img src="https://burst.shopifycdn.com/photos/t-shirt-store.jpg?width=900&format=pjpg&exif=0&iptc=0" onerror="this.onerror=null;this.src='assets/loja.jpg'" alt="Loja VÉRTICE" loading="lazy">
+  <div>
+    <h2>Sobre a VÉRTICE</h2>
+    <p>A VÉRTICE nasceu da ideia de que a rua é onde cada pessoa mostra quem é. Vértice é o ponto em que caminhos se encontram: música, skate, arte e o dia a dia da cidade.</p>
+    <p>Criamos peças minimalistas, confortáveis e cheias de presença, para quem prefere autenticidade a seguir o fluxo.</p>
+  </div>
+</section>
+<section class="bloco" id="contato">
+  <h2>Cola com a gente</h2>
+  <div class="local">
+    <div>
+      <div class="info"><h3>Endereço</h3><address>Rua do Grafite, 100 – Centro<br>Curitiba – PR</address></div>
+      <div class="info"><h3>Horários</h3><p>Segunda a sexta: 10h às 19h<br>Sábado: 10h às 16h</p></div>
+      <div class="info"><h3>Fale</h3><p>WhatsApp: (00) 00000-0000<br>Instagram: @vertice.exemplo</p></div>
+      <a class="btn verde" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Falar com a loja</a>
+    </div>
+    <iframe title="Mapa com localização ilustrativa da loja" src="https://maps.google.com/maps?q=-25.4284,-49.2733&z=16&output=embed" loading="lazy"></iframe>
+  </div>
+</section>
+</main>
+<footer>© 2026 VÉRTICE Streetwear · Projeto demonstrativo · Fotos: <a href="https://www.pexels.com">Pexels</a> e <a href="https://www.shopify.com/stock-photos">Burst</a></footer>
+<dialog id="carrinho" aria-labelledby="carrinho-titulo">
+  <h2 id="carrinho-titulo">Seu carrinho</h2>
+  <ul id="itens"></ul>
+  <p id="total"></p>
+  <a class="btn verde" id="finalizar" target="_blank" rel="noopener">Enviar pedido no WhatsApp</a>
+  <form method="dialog"><button class="btn">Fechar</button></form>
+</dialog>
+<a href="#inicio" id="voltar" hidden aria-label="Voltar ao topo">↑</a>
+</body>
+</html>
